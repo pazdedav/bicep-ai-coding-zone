@@ -6,7 +6,7 @@
             "installBicep": true,
             "version": "latest"
         },
-        "ghcr.io/devcontainers/features/powershell:1": {
+        "ghcr.io/devcontainers/features/powershell:2": {
             "modules": "az.accounts, az.resources,pester, psrule, psrule.rules.azure"
         },
         "ghcr.io/devcontainers/features/github-cli:1": {}
